@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "sqlproj: Build AWS-Database",
+			"type": "process",
+			"command": "dotnet",
+			"args": [
+				"build",
+				"/Users/ahlaamali/Python-Resource-Auomation/AWS-Database/AWS-Database.sqlproj"
+			],
+			"problemMatcher": "$sqlproj-problem-matcher",
+			"isBackground": true,
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"detail": "Builds the AWS-Database SQL project"
+		}
+	]
+}

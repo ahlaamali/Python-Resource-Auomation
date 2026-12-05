@@ -1,0 +1,7 @@
+service,environment,start_date,end_date,unblended_cost,currency,estimated
+AWS CloudShell,,2026-10-01,2026-11-01,0.0000000849,USD,False
+AWS Glue,,2026-10-01,2026-11-01,0,USD,False
+Amazon Simple Storage Service,,2026-10-01,2026-11-01,0.0006338146,USD,False
+AmazonCloudWatch,,2026-10-01,2026-11-01,0,USD,False
+CloudFront Flat-Rate Plans,,2026-10-01,2026-11-01,0,USD,False
+Tax,,2026-10-01,2026-11-01,0,USD,False
